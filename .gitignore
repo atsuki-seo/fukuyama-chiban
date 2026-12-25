@@ -1,5 +1,9 @@
 work/
-.claude/
+.claude/*
+!.claude/rules/
+!.claude/rules/**
+!.claude/skills/
+!.claude/skills/**
 __pycache__/
 node_modules/
 test-results/
