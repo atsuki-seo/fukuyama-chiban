@@ -1,7 +1,0 @@
-# FukuyamaChiban
-
-Static web map of Fukuyama lot boundaries and lot numbers. The lines are not survey results.
-
-`CLAUDE.md`, `AGENTS.md`, and the tool-specific rules are generated from `.rulesync/` by `npx --yes rulesync@55.0.0 generate`. Edit `.rulesync/` and regenerate; do not edit the generated files.
-
-See [README.md](README.md) for layout, data sources, and local checks. Do not treat the map as evidence of boundaries, distances, areas, or rights.
